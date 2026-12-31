@@ -2,6 +2,10 @@
 
 All PACE releases, newest first. Version numbers are major.minor.patch, by the size of the change. Times are UTC+8. Versions before 0.3.0 were called Money tracker.
 
+## [0.3.1] - 2026-12-31 (Thursday)
+- Fixed: PACE could close by itself, without a message, when a file window opened or closed, such as when you upload a payslip. The same fix covers receipts, backups and exports.
+- PACE now keeps its error log between starts, on your PC only, so a sudden close can be looked into.
+
 ## [0.3.0] - 2026-12-31 (Thursday)
 - The app is now called PACE: Personal Accounting, Cashflow & Expenses. It has its own logo.
 - One setup file. It installs PACE for the signed-in Windows user, without administrator rights, with a Start menu entry and a desktop shortcut.
