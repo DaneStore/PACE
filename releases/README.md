@@ -12,4 +12,11 @@ releases/
 
 `version.json` is a copy of `update/pace.json` as it was for that version.
 
-No version has been released here yet.
+Versions before 0.3.0 were called Money tracker. They run without a setup file, so their file is `MoneyTracker_vX.Y.Z.exe`. Use the newest version instead; it keeps your records.
+
+| Version | Released | Files |
+|---|---|---|
+| 0.3.0 | 2026-12-31 (Thursday) 23:30 | [Setup](v0.3.0/PACE_v0.3.0_Setup.exe) · [Release note](v0.3.0/PACE_v0.3.0_ReleaseNote.pdf) |
+| 0.2.0 | 2026-12-31 (Thursday) 23:01 | [App](v0.2.0/MoneyTracker_v0.2.0.exe) · [Release note](v0.2.0/PACE_v0.2.0_ReleaseNote.pdf) |
+| 0.1.1 | 2026-12-31 (Thursday) 22:51 | [App](v0.1.1/MoneyTracker_v0.1.1.exe) · [Release note](v0.1.1/PACE_v0.1.1_ReleaseNote.pdf) |
+| 0.1.0 | 2026-12-31 (Thursday) 22:49 | [App](v0.1.0/MoneyTracker_v0.1.0.exe) · [Release note](v0.1.0/PACE_v0.1.0_ReleaseNote.pdf) |
