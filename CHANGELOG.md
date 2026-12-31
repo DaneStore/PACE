@@ -2,6 +2,14 @@
 
 All PACE releases, newest first. Version numbers are major.minor.patch, by the size of the change. Times are UTC+8. Versions before 0.3.0 were called Money tracker.
 
+## [0.4.0] - 2026-12-31 (Thursday)
+- Check for update: a button in the side menu, on its own page and in Settings. The version at the top of the window opens it too.
+- When a new version is ready, Home shows it with Update App. The download shows its progress. PACE also looks again every 4 hours while it is open.
+- Credit card designs: choose from 154 cards of 12 banks, such as CIMB PETRONAS Visa Platinum-i and BSN Visa Platinum Al-Aiman. PACE draws them in similar colours. They are not the artwork of the banks.
+- Your name is on every card, from the first setup or from Settings. The card number is always a dummy.
+- Use my own picture: put a picture of your own card on it. The picture stays on your PC and in the backups you save.
+- Save and owe: add and edit credit cards there.
+
 ## [0.3.1] - 2026-12-31 (Thursday)
 - Fixed: PACE could close by itself, without a message, when a file window opened or closed, such as when you upload a payslip. The same fix covers receipts, backups and exports.
 - PACE now keeps its error log between starts, on your PC only, so a sudden close can be looked into.
