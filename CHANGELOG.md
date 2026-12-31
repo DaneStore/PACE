@@ -2,6 +2,15 @@
 
 All PACE releases, newest first. Version numbers are major.minor.patch, by the size of the change. Times are UTC+8. Versions before 0.3.0 were called Money tracker.
 
+## [0.5.0] - 2027-01-01 (Friday)
+- OT record: type in the date, start, end and task of each OT. PACE works out the hours, also past midnight, and warns when two entries overlap.
+- PACE marks SAT/SUN and names each public holiday, national and Selangor only. Leave, such as Annual Leave, is a dropdown.
+- Export .xlsx: writes the timesheet in the fixed template, with its date and time formats, totals, name and submission date. You set how the file name starts; your name and the month of the export follow.
+- New icon and logo for PACE, in the style of WAVE.
+- Themes page with five looks: Dark Glass, Light Glass, Misty Sage, Ember and Armour White.
+- Shorter side menu. Settings, Themes, About and Check for update are at the bottom. Tags and Add transaction are now on the Transactions page.
+- Check for update and About have a cleaner layout, with links to the release note and the changelog.
+
 ## [0.4.0] - 2026-12-31 (Thursday)
 - Check for update: a button in the side menu, on its own page and in Settings. The version at the top of the window opens it too.
 - When a new version is ready, Home shows it with Update App. The download shows its progress. PACE also looks again every 4 hours while it is open.
