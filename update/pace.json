@@ -1,16 +1,22 @@
 {
-  "version": "0.3.0",
-  "released": "2026-12-31 (Thursday) 23:30",
-  "file": "PACE_v0.3.0_Setup.exe",
-  "size": 5969814,
-  "sha256": "6A1894ABD4F452916015DD253236BDD1FADFCF1DBE46BBB8FE82D0F64F4D6A20",
+  "version": "0.3.1",
+  "released": "2026-12-31 (Thursday) 23:40",
+  "file": "PACE_v0.3.1_Setup.exe",
+  "size": 5973380,
+  "sha256": "7A522307E2CA78B86ADE011D8E5D4ECF07C4E6F4647FB0CB6509A5BB09926E7F",
   "changes": [
-    "The app is now called PACE: Personal Accounting, Cashflow & Expenses. It has its own logo.",
-    "One setup file. It installs PACE for the signed-in Windows user, without administrator rights, with a Start menu entry and a desktop shortcut.",
-    "Updates: PACE looks for a new version on the Dane Store GitHub at every start. Update App downloads it, checks its SHA-256, installs it and opens PACE again.",
-    "Records from Money tracker move over by themselves. An update or uninstall does not remove them."
+    "Fixed: PACE could close by itself, without a message, when a file window opened or closed, such as when you upload a payslip. The same fix covers receipts, backups and exports.",
+    "PACE now keeps its error log between starts, on your PC only, so a sudden close can be looked into."
   ],
   "history": [
+    {
+      "version": "0.3.1",
+      "released": "2026-12-31 (Thursday)",
+      "changes": [
+        "Fixed: PACE could close by itself, without a message, when a file window opened or closed, such as when you upload a payslip. The same fix covers receipts, backups and exports.",
+        "PACE now keeps its error log between starts, on your PC only, so a sudden close can be looked into."
+      ]
+    },
     {
       "version": "0.3.0",
       "released": "2026-12-31 (Thursday)",
