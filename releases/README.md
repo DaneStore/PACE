@@ -16,6 +16,7 @@ Versions before 0.3.0 were called Money tracker. They run without a setup file, 
 
 | Version | Released | Files |
 |---|---|---|
+| 0.4.0 | 2026-12-31 (Thursday) 23:59 | [Setup](v0.4.0/PACE_v0.4.0_Setup.exe) · [Release note](v0.4.0/PACE_v0.4.0_ReleaseNote.pdf) |
 | 0.3.1 | 2026-12-31 (Thursday) 23:40 | [Setup](v0.3.1/PACE_v0.3.1_Setup.exe) · [Release note](v0.3.1/PACE_v0.3.1_ReleaseNote.pdf) |
 | 0.3.0 | 2026-12-31 (Thursday) 23:30 | [Setup](v0.3.0/PACE_v0.3.0_Setup.exe) · [Release note](v0.3.0/PACE_v0.3.0_ReleaseNote.pdf) |
 | 0.2.0 | 2026-12-31 (Thursday) 23:01 | [App](v0.2.0/MoneyTracker_v0.2.0.exe) · [Release note](v0.2.0/PACE_v0.2.0_ReleaseNote.pdf) |
