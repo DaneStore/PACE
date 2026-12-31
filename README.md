@@ -10,7 +10,7 @@ Your records stay on your own PC. Nothing from them is kept here.
 
 ## Download
 
-**[Download PACE v0.3.0](releases/v0.3.0/PACE_v0.3.0_Setup.exe)** · [Release note](releases/v0.3.0/PACE_v0.3.0_ReleaseNote.pdf)
+**[Download PACE v0.3.1](releases/v0.3.1/PACE_v0.3.1_Setup.exe)** · [Release note](releases/v0.3.1/PACE_v0.3.1_ReleaseNote.pdf)
 
 If you use Money tracker, the first name of PACE, close it first. Your records move over by themselves.
 
