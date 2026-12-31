@@ -2,6 +2,17 @@
 
 All PACE releases, newest first. Version numbers are major.minor.patch, by the size of the change. Times are UTC+8. Versions before 0.3.0 were called Money tracker.
 
+## [0.6.0] - 2027-01-01 (Friday)
+- PACE on iPhone: a web app that you add to the Home Screen, at no cost and without the App Store. It has Home, Transactions with the calendar, Save and owe, Payslips, Tax relief, OT record, Tags and the five themes.
+- The iPhone app opens and saves without internet. It fits every iPhone size, upright and sideways, and follows the text size you set on the iPhone.
+- Sync, in Settings: keeps the same records on this PC and the iPhone, through your own Cloudflare account on its free plan.
+- Every record, receipt and payslip is locked on your device before it is sent. Only your passphrase or your recovery code opens it, so nobody can reset it for you.
+- When you change the same record on both devices, PACE uses the newer one, keeps the other and lets you choose.
+- Your devices: add a phone with a code, or remove one. A removed phone clears its records when it next opens with internet.
+- Moving to a new PC: enter your recovery code on the first screen and your records come back.
+- App lock on the iPhone: a 6-digit PIN.
+- The setup file now asks Windows to read the PACE icon again, so the taskbar should show the new one.
+
 ## [0.5.0] - 2027-01-01 (Friday)
 - OT record: type in the date, start, end and task of each OT. PACE works out the hours, also past midnight, and warns when two entries overlap.
 - PACE marks SAT/SUN and names each public holiday, national and Selangor only. Leave, such as Annual Leave, is a dropdown.

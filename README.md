@@ -10,7 +10,7 @@ Your records stay on your own PC. Nothing from them is kept here.
 
 ## Download
 
-**[Download PACE v0.5.0](releases/v0.5.0/PACE_v0.5.0_Setup.exe)** · [Release note](releases/v0.5.0/PACE_v0.5.0_ReleaseNote.pdf)
+**[Download PACE v0.6.0](releases/v0.6.0/PACE_v0.6.0_Setup.exe)** · [Release note](releases/v0.6.0/PACE_v0.6.0_ReleaseNote.pdf)
 
 If you use Money tracker, the first name of PACE, close it first. Your records move over by themselves.
 
@@ -18,11 +18,9 @@ Run the setup file and click Install. If Windows shows "Windows protected your P
 
 Once PACE is installed, it can update itself from here.
 
-## New in v0.5.0
+## New in v0.6.0
 
-- **OT record:** type in the date, start, end and task of each OT, and export the timesheet as an Excel file.
-- **Five themes:** Dark Glass, Light Glass, Misty Sage, Ember and Armour White.
-- **New icon and logo.**
+- **PACE on iPhone, with sync.** Set it up in PACE under Settings, Sync.
 
 The full list is in the [change log](CHANGELOG.md).
 
