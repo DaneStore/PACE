@@ -1,5 +1,28 @@
 # Changelog
 
-All PACE releases, newest first. Version numbers are major.minor.patch, by the size of the change. Times are UTC+8.
+All PACE releases, newest first. Version numbers are major.minor.patch, by the size of the change. Times are UTC+8. Versions before 0.3.0 were called Money tracker.
 
-No version has been released here yet.
+## [0.3.0] - 2026-12-31 (Thursday)
+- The app is now called PACE: Personal Accounting, Cashflow & Expenses. It has its own logo.
+- One setup file. It installs PACE for the signed-in Windows user, without administrator rights, with a Start menu entry and a desktop shortcut.
+- Updates: PACE looks for a new version on the Dane Store GitHub at every start. Update App downloads it, checks its SHA-256, installs it and opens PACE again.
+- Records from Money tracker move over by themselves. An update or uninstall does not remove them.
+
+## [0.2.0] - 2026-12-31 (Thursday)
+- Payslips: upload one or more PDFs. The app fills in basic pay, overtime with hours and rate, allowances, reimbursements, EPF, SOCSO, SKBBK, EIS and PCB.
+- You check every figure before it is saved. The lines must add up to the net pay.
+- Net pay is recorded as income. A salary that you already typed in is linked and not added twice.
+- Month by month table, PCB of the year and changes in basic pay.
+- EPF, SOCSO and EIS from your payslips fill in the tax relief.
+
+## [0.1.1] - 2026-12-31 (Thursday)
+- Add transaction: Group and Tag are dropdowns. The Tag list shows only the tags of the chosen group.
+
+## [0.1.0] - 2026-12-31 (Thursday)
+- First test build, under the name Money tracker. It runs without installing and works offline, with all records on your PC.
+- Income, expenses and transfers, each with a group and a tag. Untagged records wait as drafts.
+- Account cards with the balance and the spending of the month. Credit card repayments and savings do not count as spending.
+- Calendar with the spending of each day and the national and Selangor holidays of 2026 and 2027.
+- Savings goals, bills, loans, BNPL, credit cards and money between friends.
+- Tax relief with the 2026 limits, linked expenses and receipts.
+- Light and dark theme, backup and restore, and export to CSV.

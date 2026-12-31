@@ -1,4 +1,6 @@
-<h1 align="center">PACE</h1>
+<p align="center">
+  <img src="assets/pace-logo.png" alt="PACE" width="420">
+</p>
 
 <p align="center"><b>Personal Accounting, Cashflow &amp; Expenses</b></p>
 
@@ -8,7 +10,13 @@ Your records stay on your own PC. Nothing from them is kept here.
 
 ## Download
 
-No version has been released here yet. The download link will appear in this place with the first release.
+**[Download PACE v0.3.0](releases/v0.3.0/PACE_v0.3.0_Setup.exe)** · [Release note](releases/v0.3.0/PACE_v0.3.0_ReleaseNote.pdf)
+
+If you use Money tracker, the first name of PACE, close it first. Your records move over by themselves.
+
+Run the setup file and click Install. If Windows shows "Windows protected your PC", click More info, then Run anyway. It appears because the file is not signed.
+
+Once PACE is installed, it can update itself from here.
 
 ## What is where
 
@@ -17,3 +25,4 @@ No version has been released here yet. The download link will appear in this pla
 | [`releases/`](releases/) | One folder per version, with its setup file, release note and `version.json` |
 | [`update/pace.json`](update/) | The latest version, read by the app |
 | [`CHANGELOG.md`](CHANGELOG.md) | What changed in every version |
+| `assets/` | The logo used on this page |
