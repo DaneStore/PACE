@@ -1,14 +1,30 @@
 {
-  "version": "0.3.1",
-  "released": "2026-12-31 (Thursday) 23:40",
-  "file": "PACE_v0.3.1_Setup.exe",
-  "size": 5973380,
-  "sha256": "7A522307E2CA78B86ADE011D8E5D4ECF07C4E6F4647FB0CB6509A5BB09926E7F",
+  "version": "0.4.0",
+  "released": "2026-12-31 (Thursday) 23:59",
+  "file": "PACE_v0.4.0_Setup.exe",
+  "size": 5980583,
+  "sha256": "27DC82B4C97B08F44F5D7E5CE9485F0169103E1ECB206F6A360553DF2C7A008B",
   "changes": [
-    "Fixed: PACE could close by itself, without a message, when a file window opened or closed, such as when you upload a payslip. The same fix covers receipts, backups and exports.",
-    "PACE now keeps its error log between starts, on your PC only, so a sudden close can be looked into."
+    "Check for update: a button in the side menu, on its own page and in Settings. The version at the top of the window opens it too.",
+    "When a new version is ready, Home shows it with Update App. The download shows its progress. PACE also looks again every 4 hours while it is open.",
+    "Credit card designs: choose from 154 cards of 12 banks, such as CIMB PETRONAS Visa Platinum-i and BSN Visa Platinum Al-Aiman. PACE draws them in similar colours. They are not the artwork of the banks.",
+    "Your name is on every card, from the first setup or from Settings. The card number is always a dummy.",
+    "Use my own picture: put a picture of your own card on it. The picture stays on your PC and in the backups you save.",
+    "Save and owe: add and edit credit cards there."
   ],
   "history": [
+    {
+      "version": "0.4.0",
+      "released": "2026-12-31 (Thursday)",
+      "changes": [
+        "Check for update: a button in the side menu, on its own page and in Settings. The version at the top of the window opens it too.",
+        "When a new version is ready, Home shows it with Update App. The download shows its progress. PACE also looks again every 4 hours while it is open.",
+        "Credit card designs: choose from 154 cards of 12 banks, such as CIMB PETRONAS Visa Platinum-i and BSN Visa Platinum Al-Aiman. PACE draws them in similar colours. They are not the artwork of the banks.",
+        "Your name is on every card, from the first setup or from Settings. The card number is always a dummy.",
+        "Use my own picture: put a picture of your own card on it. The picture stays on your PC and in the backups you save.",
+        "Save and owe: add and edit credit cards there."
+      ]
+    },
     {
       "version": "0.3.1",
       "released": "2026-12-31 (Thursday)",
