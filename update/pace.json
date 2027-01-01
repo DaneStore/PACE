@@ -1,17 +1,34 @@
 {
-  "version": "0.6.1",
-  "released": "2027-01-01 (Friday) 21:17",
-  "file": "PACE_v0.6.1_Setup.exe",
-  "size": 6340178,
-  "sha256": "1993EBC531F2C7F21F29B8410B8843961407308586D1F565BDD319AF02232FCC",
+  "version": "0.7.0",
+  "released": "2027-01-02 (Saturday) 04:28",
+  "file": "PACE_v0.7.0_Setup.exe",
+  "size": 6344352,
+  "sha256": "5546C5D1DCD55AE9745B883A42584EDDD614851BEA40E5A110A4501D9D856FF1",
   "changes": [
-    "PACE is now made by Noctis Origin. The name is at the top of the window, and the logo is on the About page, in the setup window and in this release note.",
-    "Add a phone: the button now says that the 12-character code comes next. A code that is running out is replaced.",
-    "The iPhone app tells you when you typed the recovery code instead of the 12-character code. This part comes with the next update of the iPhone app.",
-    "The Sync page shows the web address in use.",
-    "PACE on this PC can follow your sync service to a new web address by itself. An iPhone stays on the old address until you add PACE to its Home Screen again."
+    "Summary: a new page with the money in, spent, saved and left over of a month, each compared with the month before. The running month is compared with the same days of the last one.",
+    "Spending by tag: every group and tag with its amount and share, and how much more or less than before. Select one to see its transactions.",
+    "Six months side by side, money in by tag, savings by goal, the average for each day, days without spending and the five biggest purchases.",
+    "Save and owe: bills and loans with a long name are easier to read.",
+    "Dates that you type on the PC are also shown in words, such as Thursday, 31 December 2026, so the day and month cannot be mixed up.",
+    "New icons for the Family, Personal, and Insurance and tax groups. The side menu fits in a smaller window.",
+    "A month without records says so plainly. The Sync page says \"Changes to send\" while something is waiting.",
+    "iPhone app 0.7.0: the same Summary, under More and from Transactions. Tap a tag to see its records, or a month in the chart to open it. Tab names fit on one line, and the OT hours on a payslip have a label."
   ],
   "history": [
+    {
+      "version": "0.7.0",
+      "released": "2027-01-02 (Saturday)",
+      "changes": [
+        "Summary: a new page with the money in, spent, saved and left over of a month, each compared with the month before. The running month is compared with the same days of the last one.",
+        "Spending by tag: every group and tag with its amount and share, and how much more or less than before. Select one to see its transactions.",
+        "Six months side by side, money in by tag, savings by goal, the average for each day, days without spending and the five biggest purchases.",
+        "Save and owe: bills and loans with a long name are easier to read.",
+        "Dates that you type on the PC are also shown in words, such as Thursday, 31 December 2026, so the day and month cannot be mixed up.",
+        "New icons for the Family, Personal, and Insurance and tax groups. The side menu fits in a smaller window.",
+        "A month without records says so plainly. The Sync page says \"Changes to send\" while something is waiting.",
+        "iPhone app 0.7.0: the same Summary, under More and from Transactions. Tap a tag to see its records, or a month in the chart to open it. Tab names fit on one line, and the OT hours on a payslip have a label."
+      ]
+    },
     {
       "version": "0.6.1",
       "released": "2027-01-01 (Friday)",
