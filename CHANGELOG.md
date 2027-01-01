@@ -2,6 +2,16 @@
 
 All PACE releases, newest first. Version numbers are major.minor.patch, by the size of the change. Times are UTC+8. Versions before 0.3.0 were called Money tracker.
 
+## [0.7.0] - 2027-01-02 (Saturday)
+- Summary: a new page with the money in, spent, saved and left over of a month, each compared with the month before. The running month is compared with the same days of the last one.
+- Spending by tag: every group and tag with its amount and share, and how much more or less than before. Select one to see its transactions.
+- Six months side by side, money in by tag, savings by goal, the average for each day, days without spending and the five biggest purchases.
+- Save and owe: bills and loans with a long name are easier to read.
+- Dates that you type on the PC are also shown in words, such as Thursday, 31 December 2026, so the day and month cannot be mixed up.
+- New icons for the Family, Personal, and Insurance and tax groups. The side menu fits in a smaller window.
+- A month without records says so plainly. The Sync page says "Changes to send" while something is waiting.
+- iPhone app 0.7.0: the same Summary, under More and from Transactions. Tap a tag to see its records, or a month in the chart to open it. Tab names fit on one line, and the OT hours on a payslip have a label.
+
 ## [0.6.1] - 2027-01-01 (Friday)
 - PACE is now made by Noctis Origin. The name is at the top of the window, and the logo is on the About page, in the setup window and in this release note.
 - Add a phone: the button now says that the 12-character code comes next. A code that is running out is replaced.
