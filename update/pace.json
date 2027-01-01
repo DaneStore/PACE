@@ -1,21 +1,28 @@
 {
-  "version": "0.6.0",
-  "released": "2027-01-01 (Friday) 06:16",
-  "file": "PACE_v0.6.0_Setup.exe",
-  "size": 6198289,
-  "sha256": "EA70713F8FBF33418CDA31B9E69FA361D4C7AE8F6D63A490FC698FF76B7580F9",
+  "version": "0.6.1",
+  "released": "2027-01-01 (Friday) 21:17",
+  "file": "PACE_v0.6.1_Setup.exe",
+  "size": 6340178,
+  "sha256": "1993EBC531F2C7F21F29B8410B8843961407308586D1F565BDD319AF02232FCC",
   "changes": [
-    "PACE on iPhone: a web app that you add to the Home Screen, at no cost and without the App Store. It has Home, Transactions with the calendar, Save and owe, Payslips, Tax relief, OT record, Tags and the five themes.",
-    "The iPhone app opens and saves without internet. It fits every iPhone size, upright and sideways, and follows the text size you set on the iPhone.",
-    "Sync, in Settings: keeps the same records on this PC and the iPhone, through your own Cloudflare account on its free plan.",
-    "Every record, receipt and payslip is locked on your device before it is sent. Only your passphrase or your recovery code opens it, so nobody can reset it for you.",
-    "When you change the same record on both devices, PACE uses the newer one, keeps the other and lets you choose.",
-    "Your devices: add a phone with a code, or remove one. A removed phone clears its records when it next opens with internet.",
-    "Moving to a new PC: enter your recovery code on the first screen and your records come back.",
-    "App lock on the iPhone: a 6-digit PIN.",
-    "The setup file now asks Windows to read the PACE icon again, so the taskbar should show the new one."
+    "PACE is now made by Noctis Origin. The name is at the top of the window, and the logo is on the About page, in the setup window and in this release note.",
+    "Add a phone: the button now says that the 12-character code comes next. A code that is running out is replaced.",
+    "The iPhone app tells you when you typed the recovery code instead of the 12-character code. This part comes with the next update of the iPhone app.",
+    "The Sync page shows the web address in use.",
+    "PACE on this PC can follow your sync service to a new web address by itself. An iPhone stays on the old address until you add PACE to its Home Screen again."
   ],
   "history": [
+    {
+      "version": "0.6.1",
+      "released": "2027-01-01 (Friday)",
+      "changes": [
+        "PACE is now made by Noctis Origin. The name is at the top of the window, and the logo is on the About page, in the setup window and in this release note.",
+        "Add a phone: the button now says that the 12-character code comes next. A code that is running out is replaced.",
+        "The iPhone app tells you when you typed the recovery code instead of the 12-character code. This part comes with the next update of the iPhone app.",
+        "The Sync page shows the web address in use.",
+        "PACE on this PC can follow your sync service to a new web address by itself. An iPhone stays on the old address until you add PACE to its Home Screen again."
+      ]
+    },
     {
       "version": "0.6.0",
       "released": "2027-01-01 (Friday)",
