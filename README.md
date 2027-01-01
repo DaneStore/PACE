@@ -10,7 +10,7 @@ Your records stay on your own PC. Nothing from them is kept here.
 
 ## Download
 
-**[Download PACE v0.6.1](releases/v0.6.1/PACE_v0.6.1_Setup.exe)** · [Release note](releases/v0.6.1/PACE_v0.6.1_ReleaseNote.pdf)
+**[Download PACE v0.7.0](releases/v0.7.0/PACE_v0.7.0_Setup.exe)** · [Release note](releases/v0.7.0/PACE_v0.7.0_ReleaseNote.pdf)
 
 If you use Money tracker, the first name of PACE, close it first. Your records move over by themselves.
 
@@ -18,13 +18,13 @@ Run the setup file and click Install. If Windows shows "Windows protected your P
 
 Once PACE is installed, it can update itself from here.
 
-## New in v0.6.1
+## New in v0.7.0
 
-- **Made by Noctis Origin.** Its name and logo are in the app, the setup file and the release note.
-- **Clearer sync.** Adding a phone is clearer, and the Sync page shows the web address in use.
-- **New web address.** PACE on the PC can follow your sync service to a new web address by itself.
+- **Summary:** each month's money in, spent, saved and left over, compared with the month before.
+- **More detail:** spending by tag, six months side by side, savings by goal and the biggest purchases.
+- **On iPhone too:** the same Summary is in the iPhone app.
 
-PACE on iPhone, with sync, came in v0.6.0. Set it up in PACE under Settings, Sync. The full list is in the [change log](CHANGELOG.md).
+To use PACE on iPhone, open Settings, Sync in PACE on the PC. The full list is in the [change log](CHANGELOG.md).
 
 ## What is where
 
