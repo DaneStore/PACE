@@ -2,6 +2,13 @@
 
 All PACE releases, newest first. Version numbers are major.minor.patch, by the size of the change. Times are UTC+8. Versions before 0.3.0 were called Money tracker.
 
+## [0.6.1] - 2027-01-01 (Friday)
+- PACE is now made by Noctis Origin. The name is at the top of the window, and the logo is on the About page, in the setup window and in this release note.
+- Add a phone: the button now says that the 12-character code comes next. A code that is running out is replaced.
+- The iPhone app tells you when you typed the recovery code instead of the 12-character code. This part comes with the next update of the iPhone app.
+- The Sync page shows the web address in use.
+- PACE on this PC can follow your sync service to a new web address by itself. An iPhone stays on the old address until you add PACE to its Home Screen again.
+
 ## [0.6.0] - 2027-01-01 (Friday)
 - PACE on iPhone: a web app that you add to the Home Screen, at no cost and without the App Store. It has Home, Transactions with the calendar, Save and owe, Payslips, Tax relief, OT record, Tags and the five themes.
 - The iPhone app opens and saves without internet. It fits every iPhone size, upright and sideways, and follows the text size you set on the iPhone.
